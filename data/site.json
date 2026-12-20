@@ -28,7 +28,8 @@
   },
   {
    "id": "workshops",
-   "name": "ورش العمل"
+   "name": "ورش العمل",
+   "desc": ""
   },
   {
    "id": "calendar",
