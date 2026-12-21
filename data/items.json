@@ -774,5 +774,27 @@
   ],
   "at": 1797866267754,
   "up": 1797866267754
+ },
+ {
+  "id": "mxxfegwg",
+  "sec": "duties",
+  "title": "الخطة الاسبوعية",
+  "date": "2026-12-21",
+  "link": "",
+  "desc": "رفع الخطة الاسبوعية",
+  "files": [
+   {
+    "id": "uploads/mxxfegwg/mxxfegya0.jpg",
+    "t": "img",
+    "n": "IMG_2056.jpeg"
+   },
+   {
+    "id": "uploads/mxxfegwg/mxxfejqm1.jpg",
+    "t": "img",
+    "n": "IMG_2057.jpeg"
+   }
+  ],
+  "at": 1797866687266,
+  "up": 1797866687266
  }
 ]
