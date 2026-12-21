@@ -906,5 +906,37 @@
   ],
   "at": 1797875214386,
   "up": 1797875260135
+ },
+ {
+  "id": "mxxkjb1b",
+  "sec": "strategies",
+  "title": "استراتيجية ساعي البريد",
+  "date": "2026-12-21",
+  "link": "",
+  "desc": ": زيادة دافعية الطالبات للتعلم، وتعزيز المشاركة، وتحقيق أهداف الدرس بأسلوب ممتع.",
+  "files": [
+   {
+    "id": "uploads/mxxkjb1b/mxxkjb2p0.jpg",
+    "t": "img",
+    "n": "IMG_5767.jpeg"
+   },
+   {
+    "id": "uploads/mxxkjb1b/mxxkjf7n1.jpg",
+    "t": "img",
+    "n": "IMG_5768.jpeg"
+   },
+   {
+    "id": "uploads/mxxkjb1b/mxxkjhmt2.jpg",
+    "t": "img",
+    "n": "IMG_5769.jpeg"
+   },
+   {
+    "id": "uploads/mxxkjb1b/mxxkjr843.jpg",
+    "t": "img",
+    "n": "IMG_5770.jpeg"
+   }
+  ],
+  "at": 1797875331731,
+  "up": 1797875331731
  }
 ]
