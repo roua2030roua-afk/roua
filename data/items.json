@@ -1185,5 +1185,42 @@
   ],
   "at": 1797882303255,
   "up": 1797882303255
+ },
+ {
+  "id": "mxxozum8",
+  "sec": "plan",
+  "title": "عينة من أهداف الدروس",
+  "date": "2026-12-21",
+  "link": "",
+  "desc": "",
+  "files": [
+   {
+    "id": "uploads/mxxozum8/mxxozumz0.jpg",
+    "t": "img",
+    "n": "IMG_5782.jpeg"
+   },
+   {
+    "id": "uploads/mxxozum8/mxxozxgt1.jpg",
+    "t": "img",
+    "n": "IMG_5783.jpeg"
+   },
+   {
+    "id": "uploads/mxxozum8/mxxp00bs2.jpg",
+    "t": "img",
+    "n": "IMG_5784.jpeg"
+   },
+   {
+    "id": "uploads/mxxozum8/mxxp03bq3.jpg",
+    "t": "img",
+    "n": "IMG_5785.jpeg"
+   },
+   {
+    "id": "uploads/mxxozum8/mxxp05w54.jpg",
+    "t": "img",
+    "n": "IMG_5786.jpeg"
+   }
+  ],
+  "at": 1797882812274,
+  "up": 1797882812274
  }
 ]
