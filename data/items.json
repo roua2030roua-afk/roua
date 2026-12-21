@@ -835,5 +835,32 @@
   ],
   "at": 1797869509116,
   "up": 1797869509116
+ },
+ {
+  "id": "mxxh6ews",
+  "sec": "strategies",
+  "title": "استخدام مختبرات افتراضية",
+  "date": "2026-12-21",
+  "link": "",
+  "desc": "استخدام مختبرات افتراضية لربط الدرس بماده اخرى",
+  "files": [
+   {
+    "id": "uploads/mxxh6ews/mxxh6ewv0.mov",
+    "t": "vid",
+    "n": "3C4D2644-073E-4CFF-B34C-4B7EBA501599.mov"
+   },
+   {
+    "id": "uploads/mxxh6ews/mxxh6i9s1.mov",
+    "t": "vid",
+    "n": "CDB630A8-6CF6-446E-A796-4CF1762014F5.mov"
+   },
+   {
+    "id": "uploads/mxxh6ews/mxxh6mzi2.mov",
+    "t": "vid",
+    "n": "593F26FF-8E17-4E40-A03E-3D8F54BF5AAA.mov"
+   }
+  ],
+  "at": 1797869681067,
+  "up": 1797869681067
  }
 ]
