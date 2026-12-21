@@ -813,5 +813,27 @@
   ],
   "at": 1797869303459,
   "up": 1797869303459
+ },
+ {
+  "id": "mxxh2y0n",
+  "sec": "strategies",
+  "title": "اشحن بطاريتك",
+  "date": "2026-12-21",
+  "link": "",
+  "desc": "استراتيجية لاسترجاع معلومات الدرس السابق",
+  "files": [
+   {
+    "id": "uploads/mxxh2y0n/mxxh2y2e0.jpg",
+    "t": "img",
+    "n": "IMG_5598.jpeg"
+   },
+   {
+    "id": "uploads/mxxh2y0n/mxxh30zj1.jpg",
+    "t": "img",
+    "n": "IMG_1673.png"
+   }
+  ],
+  "at": 1797869509116,
+  "up": 1797869509116
  }
 ]
