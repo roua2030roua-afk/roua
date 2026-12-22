@@ -1619,5 +1619,27 @@
   ],
   "at": 1797920519483,
   "up": 1797920573506
+ },
+ {
+  "id": "mxycj6q9",
+  "sec": "environment",
+  "title": "تهيئة البيئة الصفية",
+  "date": "2026-12-22",
+  "link": "",
+  "desc": "",
+  "files": [
+   {
+    "id": "uploads/mxycj6q9/mxycj6tz0.jpg",
+    "t": "img",
+    "n": "IMG_2028.jpeg"
+   },
+   {
+    "id": "uploads/mxycj6q9/mxycjan31.jpg",
+    "t": "img",
+    "n": "IMG_2029.jpeg"
+   }
+  ],
+  "at": 1797922339110,
+  "up": 1797922339110
  }
 ]
