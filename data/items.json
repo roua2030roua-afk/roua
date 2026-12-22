@@ -1372,5 +1372,47 @@
   ],
   "at": 1797886260342,
   "up": 1797886260342
+ },
+ {
+  "id": "mxy7an6f",
+  "sec": "classroom",
+  "title": "استخدام تطبيقات العاب الكترونيه",
+  "date": "2026-12-22",
+  "link": "",
+  "desc": "توظيف التطبيقات الالكترونية في تقييم مفاهيم الطالبه بشكل ممتع وحماسي",
+  "files": [
+   {
+    "id": "uploads/mxy7an6f/mxy7an6g0.mov",
+    "t": "vid",
+    "n": "IMG_5378.mov"
+   },
+   {
+    "id": "uploads/mxy7an6f/mxy7b8d01.jpg",
+    "t": "img",
+    "n": "IMG_5371.jpeg"
+   },
+   {
+    "id": "uploads/mxy7an6f/mxy7bbk62.jpg",
+    "t": "img",
+    "n": "IMG_5372.jpeg"
+   },
+   {
+    "id": "uploads/mxy7an6f/mxy7bfqy3.jpg",
+    "t": "img",
+    "n": "IMG_5373.jpeg"
+   },
+   {
+    "id": "uploads/mxy7an6f/mxy7bjhg4.jpg",
+    "t": "img",
+    "n": "IMG_5374.jpeg"
+   },
+   {
+    "id": "uploads/mxy7an6f/mxy7bm175.jpg",
+    "t": "img",
+    "n": "IMG_5326.jpeg"
+   }
+  ],
+  "at": 1797913580366,
+  "up": 1797913580366
  }
 ]
