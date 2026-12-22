@@ -1414,5 +1414,32 @@
   ],
   "at": 1797913580366,
   "up": 1797913580366
+ },
+ {
+  "id": "mxy7f68v",
+  "sec": "classroom",
+  "title": "استخدام تطبيق عُلا",
+  "date": "2026-12-22",
+  "link": "",
+  "desc": "تطبيق يحتوي علي اختبارات قصيره في القدرات",
+  "files": [
+   {
+    "id": "uploads/mxy7f68v/mxy7f6be0.jpg",
+    "t": "img",
+    "n": "IMG_2069.png"
+   },
+   {
+    "id": "uploads/mxy7f68v/mxy7f9km1.jpg",
+    "t": "img",
+    "n": "IMG_2070.png"
+   },
+   {
+    "id": "uploads/mxy7f68v/mxy7fc8l2.jpg",
+    "t": "img",
+    "n": "IMG_2071.png"
+   }
+  ],
+  "at": 1797913753884,
+  "up": 1797913753884
  }
 ]
