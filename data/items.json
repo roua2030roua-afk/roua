@@ -1658,5 +1658,47 @@
   ],
   "at": 1797922402153,
   "up": 1797922402153
+ },
+ {
+  "id": "mxycrgfg",
+  "sec": "environment",
+  "title": "اعمال الطالبات ومشروعاتهم",
+  "date": "2026-12-22",
+  "link": "",
+  "desc": "اعمال الطالبات ومشروعاتهم",
+  "files": [
+   {
+    "id": "uploads/mxycrgfg/mxycrgg90.jpg",
+    "t": "img",
+    "n": "afef4798-03dd-47bd-a048-e55bd74754bf.jpeg"
+   },
+   {
+    "id": "uploads/mxycrgfg/mxycrjmm1.jpg",
+    "t": "img",
+    "n": "6c2c0f58-92b1-4740-8d4a-3e89c83f7dfa.jpeg"
+   },
+   {
+    "id": "uploads/mxycrgfg/mxycrmtz2.jpg",
+    "t": "img",
+    "n": "235021c3-2ab1-4467-b4ef-2a4a3dc5f104.jpeg"
+   },
+   {
+    "id": "uploads/mxycrgfg/mxycrplq3.jpg",
+    "t": "img",
+    "n": "e94db30e-94ff-425c-b9b4-ae2468c635d3.jpeg"
+   },
+   {
+    "id": "uploads/mxycrgfg/mxycrs6b4.jpg",
+    "t": "img",
+    "n": "2e1b862b-b60a-4660-96c0-122bb44f41a4.jpeg"
+   },
+   {
+    "id": "uploads/mxycrgfg/mxycrv4p5.jpg",
+    "t": "img",
+    "n": "864f678e-d893-4bb4-b66c-ff5354691c69.jpeg"
+   }
+  ],
+  "at": 1797922735956,
+  "up": 1797922735956
  }
 ]
