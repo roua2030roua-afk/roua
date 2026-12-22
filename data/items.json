@@ -1717,5 +1717,32 @@
   ],
   "at": 1797922891807,
   "up": 1797922891807
+ },
+ {
+  "id": "mxycznus",
+  "sec": "tech",
+  "title": "تنظيم المجموعات التعليمية",
+  "date": "2026-12-22",
+  "link": "",
+  "desc": "",
+  "files": [
+   {
+    "id": "uploads/mxycznus/mxycznv60.jpg",
+    "t": "img",
+    "n": "5eaff69d-39bc-461b-ad64-a266ba715909.jpeg"
+   },
+   {
+    "id": "uploads/mxycznus/mxyczqtj1.jpg",
+    "t": "img",
+    "n": "91f1d75e-c50a-4a9e-8029-94994003dfc1.jpeg"
+   },
+   {
+    "id": "uploads/mxycznus/mxyczt7z2.jpg",
+    "t": "img",
+    "n": "ff129810-129d-4ef0-8940-14381d9b2872.jpeg"
+   }
+  ],
+  "at": 1797923107342,
+  "up": 1797923107342
  }
 ]
